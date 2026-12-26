@@ -45,8 +45,6 @@
 
 [![Dungeons, Dragons and Space Shuttles - 简体中文汉化 · 截图 6](./06-ruqa-book.png)](./06-ruqa-book.png)
 
-[![Dungeons, Dragons and Space Shuttles - 简体中文汉化 · 截图 7](./07-ruqa-burger.png)](./07-ruqa-burger.png)
-
 [![Dungeons, Dragons and Space Shuttles - 简体中文汉化 · 截图 8](./08-ruqa-quest-1.png)](./08-ruqa-quest-1.png)
 
 [![Dungeons, Dragons and Space Shuttles - 简体中文汉化 · 截图 9](./09-ruqa-quest-1629.png)](./09-ruqa-quest-1629.png)
